@@ -7,9 +7,15 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: 'Inkami Global Services | BPO, IT Solutions & Digital Marketing',
+  description: 'Premium BPO, IT services, and digital marketing solutions powered by intellectual property-driven innovation. Enterprise-grade customer service, tech support, and marketing for global businesses.',
   generator: 'v0.app',
+  keywords: 'BPO services, IT solutions, digital marketing, call center, customer service outsourcing, inbound outbound calling',
+  openGraph: {
+    title: 'Inkami Global Services | Enterprise BPO & IT Solutions',
+    description: 'IP-driven premium BPO, IT, and digital marketing services for enterprises worldwide.',
+    type: 'website',
+  },
   icons: {
     icon: [
       {

@@ -4,6 +4,13 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
+  /* Inkami Color Palette: Enterprise Tech Professional */
+  --deep-blue: #0F3D6E;
+  --innovation-teal: #0FA5A8;
+  --premium-gold: #D4A574;
+  --light-gray: #F5F5F5;
+  --dark-gray: #333333;
+  
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
