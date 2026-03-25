@@ -59,33 +59,37 @@ export default function ContactPage() {
   }
 
   return (
-    <main>
+    <main className="overflow-hidden">
       {/* Navigation */}
-      <nav className="sticky top-0 z-50 border-b border-gray-200 bg-white">
+      <nav className="sticky top-0 z-50 border-b border-purple-200/30 bg-white/95 backdrop-blur-sm">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-          <Link href="/" className="text-2xl font-bold" style={{ color: '#0F3D6E' }}>
-            Inkami
+          <Link href="/">
+            <div className="text-2xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent cursor-pointer hover:opacity-80 transition">
+              Inkami
+            </div>
           </Link>
           <div className="hidden md:flex items-center gap-8">
-            <Link href="/" className="text-sm text-gray-700 hover:text-gray-900">
-              Home
-            </Link>
-            <Link href="/bpo" className="text-sm text-gray-700 hover:text-gray-900">
-              BPO Division
-            </Link>
+            <Link href="/#services" className="text-sm text-gray-700 hover:text-purple-600 transition">Services</Link>
+            <Link href="/bpo" className="text-sm text-gray-700 hover:text-purple-600 transition">BPO Division</Link>
           </div>
         </div>
       </nav>
 
       {/* Hero Section */}
-      <section className="py-20 sm:py-32" style={{ backgroundColor: '#0F3D6E' }}>
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
-            Let's Talk
-          </h1>
-          <p className="mt-6 text-xl text-blue-100">
-            Tell us about your business needs, and we'll connect you with the right team.
-          </p>
+      <section className="relative py-20 sm:py-32 overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-purple-50 via-pink-50 to-blue-50"></div>
+        <div className="absolute top-20 right-0 w-96 h-96 bg-gradient-to-br from-purple-200 to-pink-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-bounce"></div>
+        <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-gradient-to-br from-blue-200 to-cyan-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse"></div>
+
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12 animate-float-up">
+            <h1 className="text-4xl sm:text-6xl font-bold text-gray-900 mb-6">
+              Let's <span className="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">Work Together</span>
+            </h1>
+            <p className="text-xl text-gray-700 max-w-3xl mx-auto">
+              Tell us about your business needs, and we'll connect you with the right team to drive results.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -129,44 +133,44 @@ export default function ContactPage() {
                   <div className="space-y-4">
                     <button
                       onClick={() => handleServiceSelect('bpo')}
-                      className="w-full text-left p-6 border-2 border-gray-200 rounded-lg hover:border-blue-600 hover:shadow-lg transition-all group"
+                      className="w-full text-left p-6 border-2 border-purple-200 rounded-lg hover:border-purple-600 hover:shadow-lg transition-all group bg-gradient-to-br from-purple-50 to-pink-50"
                     >
                       <h3 className="font-semibold text-gray-900 flex items-center justify-between">
                         BPO Division
-                        <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600" />
+                        <ArrowRight className="h-4 w-4 text-purple-400 group-hover:text-purple-600" />
                       </h3>
                       <p className="text-gray-600 mt-2">Inbound/outbound call center, lead generation, customer service</p>
                     </button>
 
                     <button
                       onClick={() => handleServiceSelect('it')}
-                      className="w-full text-left p-6 border-2 border-gray-200 rounded-lg hover:border-blue-600 hover:shadow-lg transition-all group"
+                      className="w-full text-left p-6 border-2 border-blue-200 rounded-lg hover:border-blue-600 hover:shadow-lg transition-all group bg-gradient-to-br from-blue-50 to-cyan-50"
                     >
                       <h3 className="font-semibold text-gray-900 flex items-center justify-between">
                         IT Solutions
-                        <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600" />
+                        <ArrowRight className="h-4 w-4 text-blue-400 group-hover:text-blue-600" />
                       </h3>
                       <p className="text-gray-600 mt-2">Custom software, cloud infrastructure, enterprise support</p>
                     </button>
 
                     <button
                       onClick={() => handleServiceSelect('digital-marketing')}
-                      className="w-full text-left p-6 border-2 border-gray-200 rounded-lg hover:border-blue-600 hover:shadow-lg transition-all group"
+                      className="w-full text-left p-6 border-2 border-pink-200 rounded-lg hover:border-pink-600 hover:shadow-lg transition-all group bg-gradient-to-br from-pink-50 to-orange-50"
                     >
                       <h3 className="font-semibold text-gray-900 flex items-center justify-between">
                         Digital Marketing
-                        <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600" />
+                        <ArrowRight className="h-4 w-4 text-pink-400 group-hover:text-pink-600" />
                       </h3>
                       <p className="text-gray-600 mt-2">SEO, lead generation, marketing campaigns, analytics</p>
                     </button>
 
                     <button
                       onClick={() => handleServiceSelect('other')}
-                      className="w-full text-left p-6 border-2 border-gray-200 rounded-lg hover:border-blue-600 hover:shadow-lg transition-all group"
+                      className="w-full text-left p-6 border-2 border-green-200 rounded-lg hover:border-green-600 hover:shadow-lg transition-all group bg-gradient-to-br from-green-50 to-teal-50"
                     >
                       <h3 className="font-semibold text-gray-900 flex items-center justify-between">
                         Other Inquiry
-                        <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-blue-600" />
+                        <ArrowRight className="h-4 w-4 text-green-400 group-hover:text-green-600" />
                       </h3>
                       <p className="text-gray-600 mt-2">General inquiries, partnerships, career opportunities</p>
                     </button>
@@ -189,7 +193,7 @@ export default function ContactPage() {
                         value={formData.companyName}
                         onChange={handleInputChange}
                         required
-                        className="mt-2 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="mt-2 w-full px-4 py-2 border border-purple-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white"
                         placeholder="Your company name"
                       />
                     </div>
@@ -202,7 +206,7 @@ export default function ContactPage() {
                         value={formData.contactName}
                         onChange={handleInputChange}
                         required
-                        className="mt-2 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="mt-2 w-full px-4 py-2 border border-purple-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white"
                         placeholder="Your name"
                       />
                     </div>
@@ -216,7 +220,7 @@ export default function ContactPage() {
                           value={formData.email}
                           onChange={handleInputChange}
                           required
-                          className="mt-2 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
+                          className="mt-2 w-full px-4 py-2 border border-purple-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white"
                           placeholder="your@company.com"
                         />
                       </div>
@@ -229,7 +233,7 @@ export default function ContactPage() {
                           value={formData.phone}
                           onChange={handleInputChange}
                           required
-                          className="mt-2 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
+                          className="mt-2 w-full px-4 py-2 border border-purple-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white"
                           placeholder="+1 (555) 000-0000"
                         />
                       </div>
@@ -243,7 +247,7 @@ export default function ContactPage() {
                         onChange={handleInputChange}
                         required
                         rows={6}
-                        className="mt-2 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
+                        className="mt-2 w-full px-4 py-2 border border-purple-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white"
                         placeholder="Describe your needs, current challenges, and timeline..."
                       />
                     </div>
@@ -263,7 +267,7 @@ export default function ContactPage() {
                       <Button
                         type="submit"
                         disabled={isLoading}
-                        className="flex-1 bg-blue-600 hover:bg-blue-700 text-white"
+                        className="flex-1 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white font-semibold"
                       >
                         {isLoading ? 'Sending...' : 'Submit'} <ArrowRight className="ml-2 h-4 w-4" />
                       </Button>
